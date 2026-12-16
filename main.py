@@ -1,17 +1,18 @@
 """Write one funny, realistic prediction about the world in 2030.
 
 The line bets on a believable near-future slice of ordinary life:
-self-driving cars are good enough to arrive early and park perfectly,
-yet family habits survive every upgrade. Grandma's two honks are the
-warm, specific twist -- the car drives itself, but the announcement
-that she has arrived is still entirely hers.
+self-driving cars are good enough to park perfectly, yet family
+habits survive every upgrade. Grandma's car gets a rule-of-three
+greeting -- two honks, waving wipers, and an early arrival with
+soup -- so the technology is new but the announcement that she has
+arrived, and brought food, is still entirely hers.
 """
 
 import os
 
 LINE = (
-    "In 2030, Grandma's self-driving car will arrive early, park "
-    "perfectly, and still honk twice so the whole street knows it's her."
+    "In 2030, self-driving cars will park perfectly, but Grandma's "
+    "will still honk twice, wave its wipers, and arrive early with soup."
 )
 
 
